@@ -1,0 +1,79 @@
+.modal {
+  background-color: rgba (0, 0, 0, 0.6);
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: -1;
+  width: 100%;
+  height: 100%;
+  backdrop-filter: blur(3px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  font-size: 40px;
+}
+
+.test-animation {
+  width: 100px;
+  height: 100px;
+  background-color: brown;
+  position: absolute;
+  top: 20px;
+  left: 0;
+  z-index: 5;
+  animation: animation-lesson 4s linear 2s infinite;
+  /* animation-fill-mode: forwards; */
+
+}
+
+input:checked ~ div {
+  animation-play-state: paused;
+}
+
+
+@keyframes animation-lesson {
+  0% {
+    transform: translate(0, 0);
+    /* left: 0;
+    top: 20px; */
+  }
+  25% {
+    transform: translate(200px, 0) scale(2, 2);
+    /* left: 200px;
+    top: 20px; */
+  }
+  50% {
+    transform: translate(200px, 200px) rotate(90deg);
+    background-color: blueviolet;
+    /* left: 200px;
+    top: 200px; */
+  }
+  100% {
+    transform: translate(0, 200px);
+    /* left: 0;
+    top: 200px; */
+  }
+}
+
+
+/* .test-animation {
+  width: 100px;
+  height: 100px;
+  background-color: brown;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 5;
+  transition: 0.5s;
+  transition-duration: 1s, 2s;
+  transition-delay: 1s;
+  transition-timing-function: linear;
+  transition-property: all;
+/* }
+
+/* .test-animation:hover {
+   background-color: var(--accent-color);
+   width: 300px;
+   height: 100px;
+} */

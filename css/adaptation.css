@@ -1,0 +1,104 @@
+@media screen and (max-width: 1160px) {
+  .container {
+    padding-left: calc(50vw - 450px);
+    padding-right: calc(50vw - 450px);
+
+    /* background-color: gray; */
+  }
+}
+
+@media screen and (max-width: 800px) {
+  .container {
+    padding-left: calc(50vw - 350px);
+    padding-right: calc(50vw - 350px);
+  }
+  .projects {
+    background-color: var(--accent-color);
+    display: flex;
+    justify-content: space-between;
+    padding-top: 100px;
+    padding-bottom: 100px;
+    flex-wrap: wrap;
+  }
+ .section-herro__link1 {
+    padding-top: 50px;
+    padding-left: 150px;
+    padding-right: 150px;
+    scale: 60%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .button-play {
+    scale: 60%;
+    margin-top: -380px;
+    margin-bottom: 200px;
+    justify-content: center;
+    align-items: first center;
+  }
+}
+@media screen and (max-width: 400px) {
+  .container {
+    padding-left: calc(50vw - 170px);
+    padding-right: calc(50vw - 170px);
+  }
+  .projects {
+    background-color: var(--accent-color);
+    display: flex;
+    justify-content: space-between;
+    padding-top: 100px;
+    padding-bottom: 100px;
+    flex-wrap: wrap;
+  }
+  .section-herro--wrapp1 {
+  max-width: 340px;
+}
+  .section-herro__link1 {
+    scale: 30%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .button-play {
+    scale: 30%;
+    /* margin-top: -100px; */
+    /* margin-bottom: 100px; */
+    /* justify-content: center; */
+    /* align-items: first center; */
+  }
+  .test-animation {
+  width: 20px;
+  height: 20px;
+  background-color: brown;
+  position: absolute;
+  top: 20px;
+  left: 0;
+  z-index: 5;
+  animation: animation-lesson 4s linear 2s infinite;
+  /* animation-fill-mode: forwards; */
+
+}
+@keyframes animation-lesson {
+  0% {
+    transform: translate(0, 0);
+    /* left: 0;
+    top: 20px; */
+  }
+  25% {
+    transform: translate(40px, 0) scale(2, 2);
+    /* left: 200px;
+    top: 20px; */
+  }
+  50% {
+    transform: translate(40px, 40px) rotate(90deg);
+    background-color: blueviolet;
+    /* left: 200px;
+    top: 200px; */
+  }
+  100% {
+    transform: translate(0, 40px);
+    /* left: 0;
+    top: 200px; */
+  }
+}
+}
